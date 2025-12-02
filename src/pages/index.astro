@@ -1,16 +1,165 @@
 ---
-
+import BaseLayout from '../layout/modele.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Ethan Carette - Étudiant en e-Business">
+  <main>
+    <div class="rectangle">
+      
+      <div class="rond"></div>
+
+      <div class="contenu">
+        <h1>Ethan Carette</h1>
+        <h2>Étudiant en e-Business</h2>
+        
+        <p class="description">
+          Je suis un jeune Étudiant en e-Business passionné par le monde numérique et les nouvelles technologies.
+		  Actuellement en formation, je développe mes compétences en marketing digital, gestion de projet web et en création 
+		  de sites internet. Mon objectif est de contribuer à la transformation digitale des entreprises.
+        </p>
+
+        <div class="info-perso">
+          <a href="mailto:ethancarette2312@gmail.com" class="lien-contact">
+            ✉️ ethancarette2312@gmail.com
+          </a>
+          <a href="tel:+32493474054" class="lien-contact">
+            📞 +32 493 47 40 54
+          </a>
+        </div>
+      </div>
+
+      <div class="image">
+        <div class="contour-image">
+          <img src="/ethanphoto.jpg" alt="photoethancarette" />
+        </div>
+        <div class="carre"></div>
+      </div>
+
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex-grow: 1;
+  }
+
+  .rectangle {
+    background-color: #D00000;
+    color: white;
+    border-radius: 20px;
+    padding: 50px;
+    max-width: 900px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-top: 5px;
+    margin-bottom: 30px;
+  }
+
+  .description {
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 500px;
+  }
+
+  .lien-contact {
+    display: block;
+    color: white;
+    text-decoration: underline;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    transition: opacity 0.3s; 
+  }
+
+  .lien-contact:hover {
+    opacity: 0.8;
+    text-decoration: none; 
+    cursor: pointer; 
+  }
+
+  .image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+
+  .contour-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 8px solid #3B82F6; 
+    overflow: hidden;
+    background-color: #ccc; 
+    z-index: 2; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center top; 
+  }
+
+  .rond {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 40px;
+    height: 40px;
+    background-color: #3B82F6;
+    border-radius: 50%;
+  }
+
+  .carre {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background-color: #3B82F6;
+    transform: rotate(45deg); 
+    z-index: 1;
+  }
+
+  @media (min-width: 850px) {
+    .rectangle {
+      flex-direction: row;
+      align-items: center;
+      text-align: left;
+      padding: 60px;
+    }
+
+    .contenu {
+      flex: 1;
+      padding-right: 20px;
+    }
+
+    .image {
+      flex: 1;
+      justify-content: flex-end;
+    }
+  }
+</style>

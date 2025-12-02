@@ -1,0 +1,55 @@
+---
+const { title } = Astro.props;
+---
+
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/ECfavicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+
+    <footer>
+      <p>
+        © 2025 Ethan Carette. Tous droits réservés. 
+        <a href="/mentions-legales">Mentions légales</a>
+      </p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F3F4F6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: auto;
+  }
+  
+  footer a {
+    color: #666;
+    text-decoration: underline;
+    transition: color 0.3s; 
+  }
+
+  footer a:hover {
+    color: #D00000; 
+    font-weight: bold; 
+    text-decoration: none;
+  }
+</style>

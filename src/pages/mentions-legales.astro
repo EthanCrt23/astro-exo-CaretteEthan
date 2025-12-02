@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layout/modele.astro';
+---
+
+<BaseLayout title="Mentions Légales - Ethan Carette">
+  <main>
+    <div class="mentions-legales">
+      <a href="/" class="retour">← Retour à l'accueil</a>
+
+      <h1>Mentions légales</h1>
+
+      <section>
+        <h2>Informations légales</h2>
+        <p>
+          Le présent site est édité par Ethan, résidant au 3 Rue du Chevalier, 7520 Ramegnies-Chin.<br>
+          Email : ethancarette2312@gmail.com<br>
+          Téléphone : +32 493 47 40 54
+        </p>
+      </section>
+
+      <section>
+        <h2>Propriété intellectuelle</h2>
+        <p>
+          L’ensemble de ce site relève de la législation belge et internationale sur le droit d’auteur et la propriété intellectuelle. 
+          Tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques.
+        </p>
+      </section>
+
+      <section>
+        <h2>Protection des données</h2>
+        <p>
+          Conformément à la loi « informatique et libertés », vous pouvez exercer votre droit d'accès aux données vous concernant et les faire rectifier en contactant : ethancarette2312@gmail.com.
+        </p>
+      </section>
+
+      <section>
+        <h2>Tribunaux compétents</h2>
+        <p>
+          En cas de litige, les tribunaux belges seront seuls compétents.
+        </p>
+      </section>
+
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  main {
+    padding: 40px 20px;
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .mentions-legales {
+    max-width: 800px; 
+    width: 100%;
+    background-color: white; 
+    padding: 40px;
+    border-radius: 8px;
+  }
+
+  .retour {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  .retour:hover {
+    text-decoration: underline;
+    color: #D00000;
+  }
+
+  h1 {
+    color: #0055FF; 
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  p {
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+  }
+</style>
